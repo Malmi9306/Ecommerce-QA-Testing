@@ -34,7 +34,7 @@ Signup, Login, Product search, Cart, Checkout and Payment, using valid, invalid 
 |---|---|
 | [`Test_Plan.md`](Test_Plan.md) | Scope, approach, environment, severity levels |
 | [`Ecommerce_QA_Testing.xlsx`](Ecommerce_QA_Testing.xlsx) | Summary, Test Cases and Bug Reports sheets |
-| [`screenshots/`](screenshots) | Evidence for the bugs and test cases |
+| [`screenshots/`](screenshots/screenshots) | Evidence for the bugs and test cases |
 
 ## Roadmap
 - [ ] More test cases (search, cart, signup)
@@ -42,6 +42,6 @@ Signup, Login, Product search, Cart, Checkout and Payment, using valid, invalid 
 - [ ] UI automation with Selenium and Python
 
 ## Author
-Hasini Malmi, [LinkedIn](https://www.linkedin.com/in/hasini-malmi/)
+Hasini Malmi | [LinkedIn](https://www.linkedin.com/in/hasini-malmi/) | [Medium](https://medium.com/@malash9711)
 
 > All data used in testing is fake. The website is a public practice site.
