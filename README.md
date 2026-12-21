@@ -2,6 +2,8 @@
 
 QA testing of the practice website [automationexercise.com](https://www.automationexercise.com): manual testing, API testing with Postman, and basic UI automation with Selenium and Python.
 
+📝 **Read the article:** [How I tested this project](https://medium.com/@malash9711/i-tested-an-e-commerce-website-as-a-qa-beginner-heres-what-i-found-9d51184656c5)
+
 ## Summary
 
 | Type | Executed | Passed | Failed |
